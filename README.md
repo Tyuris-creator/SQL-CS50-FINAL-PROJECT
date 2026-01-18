@@ -2,7 +2,9 @@
 
 By Mikhail Tiurin
 
-Video overview: <URL HERE>
+![moomins](moomins.png)
+![certificate](CS50_SQL.png)
+
 
 ## Scope
 
